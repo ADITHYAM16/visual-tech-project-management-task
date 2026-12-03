@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Mona+Sans:wght@600;700;800&family=Red+Hat+Mono:wght@500&family=Instrument+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Wix+Madefor+Display:wght@500;600;700&family=Lato:wght@400;600;700&family=Source+Code+Pro:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Login page styles */
+.sphere-3d {
+  background: radial-gradient(circle at 32% 28%, #5195D8 0%, #2D83C7 38%, #1769AA 72%, #12518A 100%);
+  box-shadow: 0 18px 38px -8px rgba(12,45,82,0.42), inset 0 2px 6px rgba(255,255,255,0.25);
+}
+.sphere-3d-soft {
+  background: radial-gradient(circle at 30% 25%, #6EAFF5 0%, #2D83C7 45%, #1769AA 85%, #12518A 100%);
+  box-shadow: 0 14px 28px -6px rgba(12,45,82,0.35), inset 0 2px 4px rgba(255,255,255,0.28);
+}
+.welcome-panel-gradient {
+  background: linear-gradient(150deg, #1769AA 0%, #155D99 48%, #12518A 100%);
+}
+.auth-backdrop {
+  background: linear-gradient(135deg, #2D83C7 0%, #1769AA 52%, #12518A 100%);
+}
+.auth-card-shadow {
+  box-shadow: 0 28px 64px -16px rgba(0,29,54,0.45), 0 8px 24px -6px rgba(0,29,54,0.22);
+}
+
+/* Developer dashboard styles */
+.dev-card-shadow { box-shadow: 0 4px 20px -2px rgba(7,59,59,0.05); }
+.hatch-green { background-image: repeating-linear-gradient(45deg,#D8EFB7,#D8EFB7 4px,#c5e39b 4px,#c5e39b 8px); }
+.hatch-aqua { background-image: repeating-linear-gradient(45deg,#A9DDD6,#A9DDD6 4px,#92cfc7 4px,#92cfc7 8px); }
+.hatch-pink { background-image: repeating-linear-gradient(45deg,#F2BFC8,#F2BFC8 4px,#e7a7b3 4px,#e7a7b3 8px); }
+.hatch-lavender { background-image: repeating-linear-gradient(45deg,#C9C9EF,#C9C9EF 4px,#b4b4e6 4px,#b4b4e6 8px); }
+
+/* Admin dashboard styles */
+.adm-soft-card-shadow { box-shadow: 0 10px 30px -10px rgba(30,24,68,0.06); }
+.adm-striped-track {
+  background-image: repeating-linear-gradient(-45deg,#F1ECF8,#F1ECF8 6px,#E6E0F3 6px,#E6E0F3 12px);
+}
+
+/* Material Symbols */
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Spinner */
+@keyframes spin { to { transform: rotate(360deg); } }
+.spinner-rotate { animation: spin 0.8s linear infinite; }
+
+/* Sidebar transition */
+.sidebar-enter { transform: translateX(-100%); }
+.sidebar-enter-active { transform: translateX(0); transition: transform 200ms ease; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
